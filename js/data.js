@@ -1,7 +1,7 @@
 // Aura & Aroma store settings. Replace the contact placeholders before launch.
 const STORE = {
   name: "Aura and Aroma",
-  whatsapp: "2330000000000", // Ghana country code + number, no + or spaces
+  whatsapp: "233245678962", // Ghana country code + number, no + or spaces
   email: "stevenscout17@gmail.com",
   instagram: "be.like.nana",
   city: "Accra, Ghana",
