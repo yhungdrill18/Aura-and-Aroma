@@ -1,17 +1,32 @@
-# Aura and Aroma
+# AURA AND AROMA
 
-A simple perfume shop with a password-protected product admin dashboard. Prices are displayed in Ghana cedis (GH₵).
+A professional online perfume store with a password-protected product admin dashboard. Prices are displayed in Ghana cedis (GH₵).
+
+## Features
+- Online perfume catalogue
+- Product photos and descriptions
+- Shopping cart
+- Admin dashboard
+- Add, edit, hide, restock and delete products
+- Supabase database integration for product storage
 
 ## Run locally
-1. Install Node.js 16 or newer.
-2. Open a terminal in this folder.
-3. Set a private admin password and start the server:
-   - Windows PowerShell: `$env:ADMIN_PASSWORD="choose-a-strong-password"; node server.js`
-   - macOS/Linux: `ADMIN_PASSWORD="choose-a-strong-password" node server.js`
-4. Open `http://localhost:3000` for the shop.
-5. Open `http://localhost:3000/admin.html` to add, edit, hide, restock or delete perfumes.
+1. Install Node.js.
+2. Open a terminal in the project folder.
+3. Install dependencies using `npm install`.
+4. Configure your private environment variables in `.env`.
+5. Start the server using `node server.js`.
+6. Open `http://localhost:3000` for the shop.
+7. Open `http://localhost:3000/admin.html` for the admin dashboard.
 
-The admin dashboard supports product photos, descriptions, fragrance concentration, scent notes, bottle sizes, prices, stock visibility, and JSON catalogue export/import. With the server running, changes are saved in `data/products.json` and appear on the shop.
+## Database
+The product catalogue is stored in Supabase using the `shop_catalogue` table.
 
-## Before going live
-Update the WhatsApp number, email, Instagram, phone and address in `js/data.js`. Replace sample products/prices with your real stock. Set a strong `ADMIN_PASSWORD`; do not publish using the example password. Configure HTTPS and persistent storage on your hosting provider. Review privacy/terms for your business and Ghanaian legal requirements.
+## Security
+- Keep `.env` private.
+- Never publish your Supabase secret key.
+- Use a strong admin password.
+- Enable HTTPS when deploying online.
+
+## Project
+AURA AND AROMA — Online Perfume Store.
