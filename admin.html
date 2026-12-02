@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — Aura and Aroma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin">
+
+<!-- Login (server mode) -->
+<section class="login" id="login" hidden>
+  <form class="login-card" id="login-form">
+    <p class="logo"><img class="brand-mark" src="/logo.svg" alt="Aura and Aroma"></p>
+    <h1>Admin</h1>
+    <p class="muted">Sign in to manage your products.</p>
+    <input type="password" id="password" placeholder="Password" required autocomplete="current-password" aria-label="Password">
+    <p class="err" id="login-err" hidden></p>
+    <button class="btn btn-block">Sign in</button>
+    <a href="index.html" class="back">← Back to shop</a>
+  </form>
+</section>
+
+<!-- Dashboard -->
+<div id="app" hidden>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="admin.html" class="logo"><img class="brand-mark" src="/logo.svg" alt="Aura and Aroma"> <span>ADMIN</span></a>
+      <a href="index.html" class="btn btn-sm btn-ghost nomt" target="_blank">View shop ↗</a>
+      <button class="btn btn-sm nomt" id="add-btn">+ Add product</button>
+      <button class="btn btn-sm btn-ghost nomt" id="logout" hidden>Sign out</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="banner" id="banner" hidden></div>
+
+    <div class="stats">
+      <div><strong id="s-total">0</strong><span>Products</span></div>
+      <div><strong id="s-live">0</strong><span>In stock</span></div>
+      <div><strong id="s-sold">0</strong><span>Sold out</span></div>
+      <div><strong id="s-hidden">0</strong><span>Hidden</span></div>
+    </div>
+
+    <div class="toolbar">
+      <input type="search" id="a-search" placeholder="Search your products…" aria-label="Search" class="a-search">
+      <div class="chips">
+        <button class="chip" id="export-btn">Export</button>
+        <label class="chip" for="import-file">Import</label>
+        <input type="file" id="import-file" accept="application/json" hidden>
+        <button class="chip" id="reset-btn">Reset to defaults</button>
+      </div>
+    </div>
+
+    <ul class="plist" id="plist"></ul>
+  </main>
+</div>
+
+<!-- Add / edit -->
+<dialog id="form-dlg">
+  <button class="x dlg-x" data-close aria-label="Close">✕</button>
+  <form class="pform" id="pform">
+    <h2 id="form-title">Add product</h2>
+
+    <label class="f">Photo
+      <div class="photo">
+        <div class="photo-prev" id="photo-prev">No photo</div>
+        <div class="photo-actions">
+          <label class="chip" for="photo-file">Upload photo</label>
+          <input type="file" id="photo-file" accept="image/*" hidden>
+          <button type="button" class="chip" id="photo-clear">Remove</button>
+          <small class="muted">Optional. Without a photo we show a simple perfume bottle illustration.</small>
+        </div>
+      </div>
+    </label>
+
+    <label class="f">Product name
+      <input name="name" required maxlength="80" placeholder="e.g. Velvet Bloom Eau de Parfum">
+    </label>
+
+    <div class="row2">
+      <label class="f">Category
+        <input name="cat" required list="cats" maxlength="30" placeholder="Women, Men, Unisex, Gift Sets…">
+        <datalist id="cats"></datalist>
+      </label>
+
+    </div>
+
+    <label class="f">Description
+      <textarea name="description" rows="3" maxlength="400" placeholder="Describe the fragrance notes, character and occasion"></textarea>
+    </label>
+
+    <div class="row2">
+      <label class="f">Concentration
+        <select name="condition">
+          <option>Eau de Parfum</option><option>Eau de Toilette</option><option>Parfum</option><option>Eau de Cologne</option><option>Body Mist</option>
+        </select>
+      </label>
+      <label class="f">Label (optional)
+        <input name="tag" maxlength="20" placeholder="New, Best seller, Deal…">
+      </label>
+    </div>
+
+    <label class="f">Scent notes <small class="muted">comma separated, e.g. Rose, Vanilla, Amber</small>
+      <input name="colors" placeholder="Black, White">
+    </label>
+
+    <div class="f">
+      <span>Bottle sizes &amp; prices (GH₵)</span>
+      <input name="variantName" list="vnames" class="vname" placeholder="Option name, e.g. 50ml" value="Bottle size">
+      <datalist id="vnames"><option>Bottle size</option><option>Size</option><option>Set</option></datalist>
+      <div id="vrows"></div>
+      <button type="button" class="chip" id="add-variant">+ Add option</button>
+    </div>
+
+    <label class="f">Longevity / details
+      <input name="box" maxlength="120" placeholder="e.g. 6–8 hours, 50ml bottle">
+    </label>
+
+    <div class="switches">
+      <label class="sw-row"><input type="checkbox" name="inStock" checked> In stock</label>
+      <label class="sw-row"><input type="checkbox" name="visible" checked> Show on shop</label>
+    </div>
+
+    <p class="err" id="form-err" hidden></p>
+    <button class="btn btn-block" id="save-btn">Save product</button>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/data.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/art.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

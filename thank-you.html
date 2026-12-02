@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Order received — Aura and Aroma</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap nav"><a href="index.html" class="logo">STEWARD<span> DEALS</span></a></div></header>
+
+<main class="center-page">
+  <div class="check">✓</div>
+  <h1 id="ty-title">Thank you.</h1>
+  <p class="muted" id="ty-sub">Your order is almost done. Send it on WhatsApp so we can confirm it.</p>
+  <p class="ref" id="ty-ref" hidden></p>
+
+  <ol class="steps">
+    <li><b>Send your order on WhatsApp.</b> It should have opened with your order ready. Just press send.</li>
+    <li><b>We confirm.</b> We check stock and give you the delivery fee and payment details.</li>
+    <li><b>You pay &amp; we ship.</b> Delivery timing depends on your location and will be confirmed when your order is placed.</li>
+  </ol>
+
+  <div class="actions">
+    <a class="btn" id="ty-wa" data-wa href="#" target="_blank" rel="noopener">Open WhatsApp</a>
+    <a class="btn btn-ghost" href="index.html">Back to the shop</a>
+  </div>
+  <p class="small muted">Questions? Call <span data-store="phone"></span> or email <a data-mailto href="#"></a>.</p>
+</main>
+
+<script src="js/data.js"></script>
+<script src="js/page.js"></script>
+<script src="js/consent.js"></script>
+<script>
+  try {
+    const o = JSON.parse(sessionStorage.getItem("sd-last-order"));
+    if (o) {
+      document.getElementById("ty-title").textContent = "Thank you, " + o.name.split(" ")[0] + ".";
+      const r = document.getElementById("ty-ref"); r.textContent = "Order reference: " + o.ref; r.hidden = false;
+      document.getElementById("ty-wa").href = "https://wa.me/" + STORE.whatsapp + "?text=" + encodeURIComponent(o.msg);
+    }
+  } catch (e) { /* visited directly */ }
+</script>
+</body>
+</html>

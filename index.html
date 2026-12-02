@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aura and Aroma — Discover your signature scent</title>
+<meta name="description" content="Discover elegant perfumes for every mood, moment and signature.">
+<meta name="theme-color" content="#f7f2eb">
+<link rel="canonical" href="%SITE_URL%/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aura and Aroma">
+<meta property="og:title" content="Aura and Aroma — Discover your signature scent">
+<meta property="og:description" content="Discover elegant perfumes for every mood, moment and signature.">
+<meta property="og:url" content="%SITE_URL%/">
+<meta property="og:image" content="%SITE_URL%/images/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"Aura and Aroma","url":"%SITE_URL%/","image":"%SITE_URL%/images/og.png",
+ "description":"A considered collection of fragrances for every mood and moment.","areaServed":"GH",
+ "address":{"@type":"PostalAddress","addressLocality":"Accra","addressCountry":"GH"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="#top" class="logo"><img class="brand-mark" src="/logo.svg" alt="Aura and Aroma"></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#shop">Shop</a>
+      <a href="#why">Our promise</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-btn" data-open-cart aria-label="Open cart"><svg class="bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V7a3 3 0 0 1 6 0v1"/></svg><span class="dot" data-count>0</span></button>
+    <button class="nav-toggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="wrap hero-wrap">
+    <div class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">A fragrance for every feeling</p>
+        <h1>Where aura<br>meets <em>aroma.</em></h1>
+        <p class="lead">Discover thoughtfully selected fragrances that leave a beautiful, lasting impression.</p>
+        <div class="hero-cta">
+          <a href="#shop" class="btn btn-light">Explore fragrances <span aria-hidden="true">→</span></a>
+          <a data-wa href="#" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+        </div>
+      </div>
+      <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section class="wrap trust">
+    <div><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.2-2.9 7.7-7 9.5-4.1-1.8-7-5.3-7-9.5V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><strong>Curated fragrances</strong><span>Scents for every style and occasion</span></div>
+    <div><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 7.5 12 3l8.5 4.5v9L12 21l-8.5-4.5v-9Z"/><path d="m3.5 7.5 8.5 4.5m0 0 8.5-4.5M12 12v9"/></svg></span><strong>Quality you can trust</strong><span>Carefully selected fragrance collections</span></div>
+    <div><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span><strong>Ghana-wide delivery</strong><span>Delivery options available across Ghana</span></div>
+    <div><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/></svg></span><strong>Personal service</strong><span>We are here to help you find your scent</span></div>
+  </section>
+
+  <section class="section" id="shop">
+    <div class="wrap">
+      <div class="head">
+        <h2>Find the scent<br><span class="soft">that feels like you.</span></h2>
+        <p class="muted" id="count"></p>
+      </div>
+      <div class="toolbar">
+        <div class="chips" id="chips"></div>
+        <div class="tools">
+          <input type="search" id="search" placeholder="Search perfumes…" aria-label="Search perfumes">
+          <select id="sort" aria-label="Sort">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="why">
+    <div class="wrap">
+      <h2>The Aura and Aroma experience</h2>
+      <div class="why">
+        <div><span class="n">01</span><h3>Find your signature</h3><p>Explore fragrances selected to complement your personality, mood and everyday moments.</p></div>
+        <div><span class="n">02</span><h3>Clear, simple shopping</h3><p>Browse sizes and prices clearly, then place your order in just a few steps.</p></div>
+        <div><span class="n">03</span><h3>Here to help</h3><p>Need help choosing? Chat with us and we will help you find a fragrance you will love.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap faq">
+      <h2>A few things to know</h2>
+      <details><summary>Are the fragrances authentic?</summary><p>We aim to source quality fragrances. Product details and concentration are shown on each listing.</p></details>
+      <details><summary>How do I place an order?</summary><p>Add your fragrances to the cart, complete the checkout details and send your order through WhatsApp. We will confirm availability, delivery and payment with you.</p></details>
+      <details><summary>Do you deliver across Ghana?</summary><p>Yes. Contact us with your location and we will confirm the available delivery option and estimated timing.</p></details>
+      <details><summary>Can you help me choose a fragrance?</summary><p>Absolutely. Tell us the kind of scents you enjoy and we can help you narrow down your options.</p></details>
+      <details><summary>Which bottle sizes are available?</summary><p>Available sizes vary by fragrance. Check the product listing for the options currently in stock.</p></details>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap contact">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s find your next favourite.</h2>
+        <p class="muted">Message us and we will help you discover a fragrance that suits you.</p>
+      </div>
+      <div class="contact-card">
+        <a data-wa href="#" target="_blank" rel="noopener" class="btn btn-block">Message on WhatsApp</a>
+        <p><span>Email</span><a id="mail" href="#"></a></p>
+        <p><span>Instagram</span><a id="ig" href="#" target="_blank" rel="noopener"></a></p>
+        <p><span>Phone</span><b data-store="phone"></b></p>
+        <p><span>Address</span><b data-store="address"></b></p>
+        <p><span>Hours</span><b data-store="hours"></b></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="foot-links"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of sale</a><a href="#" data-cookie-settings>Cookie settings</a></p>
+    <p>&copy; <span id="year"></span> Aura and Aroma · <span data-store="address"></span></p>
+    <p>Aura and Aroma — Perfume. Your signature. Your aura. <a href="admin.html" class="admin-link">Admin</a></p>
+  </div>
+</footer>
+
+<!-- Cart drawer -->
+<div class="overlay" data-close-cart></div>
+<aside class="cart" id="cart" aria-hidden="true" aria-label="Shopping cart">
+  <div class="cart-head"><h2>Your cart</h2><button class="x" data-close-cart aria-label="Close cart">✕</button></div>
+  <ul class="lines" id="lines"></ul>
+  <div class="cart-foot" id="cart-foot" hidden>
+    <div class="sub"><span>Subtotal</span><strong id="subtotal">GH₵0</strong></div>
+    <p class="muted small">Delivery fee is confirmed on WhatsApp based on your location.</p>
+    <button class="btn btn-block" data-checkout>Checkout</button>
+  </div>
+</aside>
+
+<!-- Product detail -->
+<dialog id="detail">
+  <button class="x dlg-x" data-close-dialog aria-label="Close">✕</button>
+  <div class="detail" id="detail-body"></div>
+</dialog>
+
+<!-- Checkout -->
+<dialog id="checkout">
+  <button class="x dlg-x" data-close-dialog aria-label="Close">✕</button>
+  <form id="co-form" class="co" novalidate>
+    <h2>Checkout</h2>
+    <ul class="co-lines" id="co-lines"></ul>
+    <input name="name" placeholder="Full name" required autocomplete="name" aria-label="Full name">
+    <input name="phone" type="tel" placeholder="Phone number" required autocomplete="tel" aria-label="Phone number">
+    <select name="city" required aria-label="City">
+      <option value="">City / region</option>
+      <option>Accra</option><option>Kasoa</option><option>Tema</option><option>Weija</option><option>Cape Coast</option><option>Kumasi</option><option>Other</option>
+    </select>
+    <input name="address" placeholder="Delivery address" required autocomplete="street-address" aria-label="Delivery address">
+    <select name="payment" required aria-label="Payment method">
+      <option>Mobile Money</option><option>Bank transfer</option><option>Cash on delivery (where available)</option>
+    </select>
+    <input name="note" placeholder="Note (optional)" aria-label="Note">
+    <button class="btn btn-block" id="co-submit">Place order on WhatsApp</button>
+    <p class="muted small center">We will confirm payment and delivery details on WhatsApp.</p>
+  </form>
+</dialog>
+
+<div class="sticky-cta" aria-label="Quick actions">
+  <a data-wa href="#" target="_blank" rel="noopener" class="btn btn-ghost">WhatsApp us</a>
+  <button class="btn" data-open-cart>Cart <span data-count>0</span></button>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/data.js"></script>
+<script src="js/catalog.js"></script>
+<script src="js/art.js"></script>
+<script src="js/page.js"></script>
+<script src="js/consent.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+/* Legal pages, 404 and thank-you */
+.legal { max-width: 760px; padding: 2.5rem 0 4rem; }
+.legal h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: .2em; }
+.legal h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; letter-spacing: -.01em; }
+.legal p, .legal li { color: #3b3b42; font-size: .95rem; }
+.legal ul { padding-left: 1.2rem; }
+.legal li { margin: .35rem 0; }
+.legal a { color: var(--accent); }
+.eyebrow-d { text-transform: uppercase; letter-spacing: .2em; font-size: .72rem; color: var(--muted); margin: 0 0 .5rem; font-weight: 500; }
+mark.todo { background: #fff3c4; color: #5c4a00; padding: 0 .3em; border-radius: 4px; }
+.tbl { width: 100%; border-collapse: collapse; font-size: .88rem; margin: .8rem 0; background: #fff; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+.tbl th, .tbl td { text-align: left; padding: .65rem .9rem; border-bottom: 1px solid var(--line); }
+.tbl th { background: var(--tile); font-weight: 600; }
+.tbl tr:last-child td { border-bottom: none; }
+
+.foot-links { display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; margin: 0 0 .8rem; }
+.foot-links a { color: var(--ink); text-decoration: none; font-weight: 500; }
+.foot-links a:hover { text-decoration: underline; }
+
+.center-page { max-width: 560px; margin: 0 auto; padding: clamp(3rem, 10vw, 6rem) 1.4rem; text-align: center; display: flex; flex-direction: column; align-items: center; }
+.center-page h1 { margin-bottom: .3em; }
+.big-code { font-size: clamp(5rem, 22vw, 9rem); font-weight: 700; letter-spacing: -.05em; line-height: 1; margin: 0; color: var(--ink); opacity: .1; }
+.actions { display: flex; gap: .7rem; flex-wrap: wrap; justify-content: center; margin: 1.6rem 0 1rem; }
+.actions .btn-ghost { margin-top: 0; }
+.check { width: 64px; height: 64px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; font-size: 1.8rem; margin-bottom: 1rem; }
+.ref { background: #fff; border: 1px solid var(--line); border-radius: 999px; padding: .35rem 1.1rem; font-weight: 600; font-size: .9rem; }
+.steps { text-align: left; padding-left: 1.2rem; margin: 1.4rem 0 0; color: var(--muted); font-size: .92rem; }
+.steps li { margin: .7rem 0; padding-left: .3rem; }
+.steps b { color: var(--ink); font-weight: 600; }
+.small { font-size: .82rem; }

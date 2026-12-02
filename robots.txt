@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /api/
+Disallow: /thank-you.html
+
+Sitemap: %SITE_URL%/sitemap.xml
